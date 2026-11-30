@@ -32,6 +32,13 @@
     "lbl:longitude":127.019659,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8349535: \"8349535\tSeocho-gu\tSeocho-gu\tSeocho District,Seocho-gu,Sochkho,rui cao qu,seochogu,\u0421\u043e\u0447\u0445\u043e,\u745e\u8349\u533a,\u745e\u8349\u5340,\uc11c\ucd08\uad6c\t37.49447\t127.01088\tA\tADM2\tKR\t\t11\t11220\t\t\t405126\t\t34\tAsia/Seoul\t2026-05-10\"",
+            "property":"name:eng_x_variant",
+            "url":"https://www.geonames.org/8349535"
+        }
+    ],
     "meso:admin_1_en":"Seoul",
     "meso:admin_1_lo":"\uc11c\uc6b8\ud2b9\ubcc4\uc2dc",
     "meso:diss_me":"Seocho-guSeoul",
@@ -60,7 +67,6 @@
         "Seocho"
     ],
     "name:eng_x_variant":[
-        "Gangnam",
         "Seocho-gu",
         "Seocho District"
     ],
@@ -173,7 +179,7 @@
         }
     ],
     "wof:id":890473319,
-    "wof:lastmodified":1695886635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seocho",
     "wof:parent_id":85673185,
     "wof:placetype":"county",

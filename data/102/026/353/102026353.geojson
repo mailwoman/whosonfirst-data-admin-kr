@@ -17,6 +17,12 @@
     "lbl:longitude":129.002102,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr (id=85673227): \"85673227 | Busan | region | KR | parent_id 85632231 | 35.23306,129.117422 | is_current 1 | gn:id=1838519, iso:code=KR-26, wd:id=Q16520\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":35.11741,
     "mps:longitude":129.002102,
     "mz:hierarchy_label":1,
@@ -546,10 +552,9 @@
     "wd:longitude":129.040278,
     "wd:wordcount":4396,
     "wof:belongsto":[
-        102191569,
         85632231,
         85673227,
-        890474617
+        102191569
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -568,16 +573,15 @@
         {
             "continent_id":102191569,
             "country_id":85632231,
-            "county_id":890474617,
             "locality_id":102026353,
             "region_id":85673227
         }
     ],
     "wof:id":102026353,
-    "wof:lastmodified":1690938240,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Busan",
-    "wof:parent_id":890474617,
+    "wof:parent_id":85673227,
     "wof:placetype":"locality",
     "wof:population":3678555,
     "wof:population_rank":12,

@@ -11,7 +11,7 @@
     "geom:longitude":127.062491,
     "gn:country":"KR",
     "gn:fcode":"ADM2",
-    "gn:population":0,
+    "gn:population":508135,
     "gp:adm0":23424868,
     "iso:country":"KR",
     "label:eng_x_preferred_longname":[
@@ -33,6 +33,13 @@
     "lbl:longitude":127.054005,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1843140: \"1843140\tGangnam-gu\tGangnam-gu\tGangnam District,Gangnam-gu,Kannamgu,district de Gangnam,gangnam,gangnamgu,jiang nan qu,\u041a\u0430\u043d\u043d\u0430\u043c\u0433\u0443,\u6c5f\u5357\u533a,\u6c5f\u5357\u5340,\uac15\ub0a8,\uac15\ub0a8\uad6c\t37.4951\t127.06278\tA\tADM2\tKR\t\t11\t11230\t\t\t508135\t\t22\tAsia/Seoul\t2026-05-10\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/1843140"
+        }
+    ],
     "meso:admin_1_en":"Seoul",
     "meso:admin_1_lo":"\uc11c\uc6b8\ud2b9\ubcc4\uc2dc",
     "meso:diss_me":"Gangnam-guSeoul",
@@ -291,12 +298,13 @@
         }
     ],
     "wof:id":890474447,
-    "wof:lastmodified":1695886635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gangnam",
     "wof:parent_id":85673185,
     "wof:placetype":"county",
     "wof:placetype_local":"district",
-    "wof:population":0,
+    "wof:population":508135,
+    "wof:population_rank":11,
     "wof:repo":"whosonfirst-data-admin-kr",
     "wof:superseded_by":[],
     "wof:supersedes":[],

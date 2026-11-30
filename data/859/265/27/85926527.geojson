@@ -16,6 +16,12 @@
     "lbl:latitude":35.108783,
     "lbl:longitude":129.121853,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108746497 name=Nam: \"Yongho-dong at 35.1088, 129.1219 is in Busan's Nam-gu; Saha-gu is on the opposite, western side of the city.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":35.105552,
     "mps:longitude":129.124057,
     "mz:hierarchy_label":0,
@@ -63,11 +69,10 @@
     ],
     "src:lbl_centroid":"yerbashapes",
     "wof:belongsto":[
-        102191569,
         85632231,
-        890474617,
-        102026353,
-        85673227
+        85673227,
+        102191569,
+        1108746497
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -85,8 +90,7 @@
         {
             "continent_id":102191569,
             "country_id":85632231,
-            "county_id":890474617,
-            "locality_id":102026353,
+            "county_id":1108746497,
             "neighbourhood_id":85926527,
             "region_id":85673227
         }
@@ -95,9 +99,9 @@
     "wof:lang":[
         "kor"
     ],
-    "wof:lastmodified":1601423135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yongho-dong",
-    "wof:parent_id":102026353,
+    "wof:parent_id":1108746497,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-kr",
     "wof:superseded_by":[],

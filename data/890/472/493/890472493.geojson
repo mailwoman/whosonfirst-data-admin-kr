@@ -16,14 +16,33 @@
     "iso:country":"KR",
     "lbl:bbox":"126.91083,35.13111,126.92083,35.14111",
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890472493 name=Nam District language=eng privateuse=preferred: \"The record is Yangnim-dong but every names row is the name of the enclosing Nam District of Gwangju (county 890472185).\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890472493 name=Nam District language=nld privateuse=preferred: \"The record is Yangnim-dong but every names row is the name of the enclosing Nam District of Gwangju (county 890472185).\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890472493 name=\ub0a8\uad6c language=kor privateuse=preferred: \"The record is Yangnim-dong but every names row is the name of the enclosing Nam District of Gwangju (county 890472185).\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890472493 name=\u041d\u0430\u043c language=rus privateuse=preferred: \"The record is Yangnim-dong but every names row is the name of the enclosing Nam District of Gwangju (county 890472185).\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=890472185 name=Nam: \"Yangnim-dong is a dong of Nam-gu, Gwangju, not Seo-gu.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":15.0,
     "name:ceb_x_preferred":[
         "Nam-gu"
-    ],
-    "name:eng_x_preferred":[
-        "Nam District"
     ],
     "name:ita_x_preferred":[
         "Nam-gu"
@@ -31,20 +50,11 @@
     "name:jpn_x_preferred":[
         "\u5357\u533a"
     ],
-    "name:kor_x_preferred":[
-        "\ub0a8\uad6c"
-    ],
     "name:mal_x_preferred":[
         "\u0d28\u0d3e\u0d02 \u0d1c\u0d3f\u0d32\u0d4d\u0d32"
     ],
     "name:nan_x_preferred":[
         "Nam Khu"
-    ],
-    "name:nld_x_preferred":[
-        "Nam District"
-    ],
-    "name:rus_x_preferred":[
-        "\u041d\u0430\u043c"
     ],
     "name:spa_x_preferred":[
         "Nam-gu"
@@ -78,12 +88,10 @@
     "src:population":"geonames",
     "wd:wordcount":189,
     "wof:belongsto":[
+        85632231,
         85673199,
         102191569,
-        85632231,
-        102026391,
-        890472273,
-        85673219
+        890472185
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -100,24 +108,15 @@
         {
             "continent_id":102191569,
             "country_id":85632231,
-            "county_id":890472273,
-            "locality_id":102026391,
+            "county_id":890472185,
             "neighbourhood_id":890472493,
             "region_id":85673199
-        },
-        {
-            "continent_id":102191569,
-            "country_id":85632231,
-            "county_id":890472273,
-            "locality_id":102026391,
-            "neighbourhood_id":890472493,
-            "region_id":85673219
         }
     ],
     "wof:id":890472493,
-    "wof:lastmodified":1690938337,
+    "wof:lastmodified":1796066469,
     "wof:name":"\uc591\ub9bc\ub3d9",
-    "wof:parent_id":102026391,
+    "wof:parent_id":890472185,
     "wof:placetype":"neighbourhood",
     "wof:population":0,
     "wof:repo":"whosonfirst-data-admin-kr",

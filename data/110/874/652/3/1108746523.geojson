@@ -29,6 +29,25 @@
     "lbl:longitude":127.099791,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=890474447, name='Gangnam', language='eng'): \"890474447 | Gangnam | eng | preferred | official 0 | source wof\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=890474447, name='Gangnam District', language='eng'): \"890474447 | Gangnam District | eng | variant | official 0 | source wof\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=890474447, name='\uac15\ub0a8\uad6c', language='kor'): \"890474447 | \uac15\ub0a8\uad6c | kor | preferred | official 1 | source wof\"",
+            "property":"name:kor_x_variant"
+        },
+        {
+            "citation":"GeoNames row 8659237: \"8659237\tSujeong-gu\tSujeong-gu\t\t37.433\t127.103\tA\tADM3\tKR\t\t13\t31020\t31021\t\t0\t\t39\tAsia/Seoul\t2019-04-16\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8659237"
+        }
+    ],
     "meso:admin_1_en":"Gyeonggi-do",
     "meso:admin_1_lo":"\uacbd\uae30\ub3c4",
     "meso:diss_me":"SeongnamsisujeongguGyeonggi-do",
@@ -93,9 +112,7 @@
         "Sujeong"
     ],
     "name:eng_x_variant":[
-        "Gangnam",
-        "Seongnamsisujeonggu",
-        "Gangnam District"
+        "Seongnamsisujeonggu"
     ],
     "name:epo_x_preferred":[
         "Kannam Distrikto"
@@ -156,9 +173,6 @@
     ],
     "name:kor_x_preferred":[
         "\uc131\ub0a8\uc2dc\uc218\uc815\uad6c"
-    ],
-    "name:kor_x_variant":[
-        "\uac15\ub0a8\uad6c"
     ],
     "name:lat_x_preferred":[
         "Gangnam"
@@ -253,6 +267,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8659237,
         "meso:local_id":"31021",
         "wd:id":"Q20398"
     },
@@ -269,7 +284,7 @@
         }
     ],
     "wof:id":1108746523,
-    "wof:lastmodified":1695886624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sujeong",
     "wof:parent_id":85673191,
     "wof:placetype":"county",

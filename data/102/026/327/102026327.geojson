@@ -17,6 +17,16 @@
     "lbl:longitude":127.009676,
     "lbl:max_zoom":12.0,
     "lbl:min_zoom":2.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102026327 name=\uc11c\uc6b8\ub300 language=kor privateuse=variant: \"\uc11c\uc6b8\ub300 is the short name of Seoul National University, and The City of Blinding Lights is a song title, not a name of the city.\"",
+            "property":"name:kor_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102026327 name=The City of Blinding Lights language=eng privateuse=colloquial: \"\uc11c\uc6b8\ub300 is the short name of Seoul National University, and The City of Blinding Lights is a song title, not a name of the city.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":37.539619,
     "mps:longitude":127.009676,
     "mz:hierarchy_label":1,
@@ -185,8 +195,7 @@
         "Seoul"
     ],
     "name:eng_x_colloquial":[
-        "Hanseong",
-        "The City of Blinding Lights"
+        "Hanseong"
     ],
     "name:eng_x_historical":[
         "Hanyang"
@@ -391,7 +400,6 @@
         "\uc11c\uc6b8"
     ],
     "name:kor_x_variant":[
-        "\uc11c\uc6b8\ub300",
         "\uc11c\uc6b8\uc2dc",
         "\uc11c\uc6b8\ud2b9\ubcc4",
         "\uc11c\uc6b8\ud2b9\ubcc4\uc2dc",
@@ -896,7 +904,7 @@
     "wof:lang":[
         "kor"
     ],
-    "wof:lastmodified":1690938263,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Seoul",
     "wof:parent_id":890475295,
