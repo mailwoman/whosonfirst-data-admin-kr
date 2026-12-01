@@ -25,10 +25,6 @@
         {
             "citation":"Mailwoman gazetteer row names id=890476045 name=\u041f\u0443\u0441\u0430\u043d\u0434\u0436\u0438\u043d\u0433\u0443 language=rus privateuse=preferred: \"The record is Beomcheon-dong but every names row and wd:id Q50390 belong to the enclosing Busanjin District, which is county 890475779 with the same Wikidata id.\"",
             "property":"name:rus_x_preferred"
-        },
-        {
-            "citation":"Mailwoman gazetteer row spr id=890475779 name=Busanjin: \"Beomcheon-dong is a dong of Busanjin-gu, not Saha-gu.\"",
-            "property":"wof:parent_id"
         }
     ],
     "mz:hierarchy_label":1,
@@ -104,10 +100,11 @@
     "qs:pop_sr":"0",
     "wd:wordcount":258,
     "wof:belongsto":[
-        85632231,
         85673227,
         102191569,
-        890475779
+        85632231,
+        102026353,
+        890474617
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -123,7 +120,8 @@
         {
             "continent_id":102191569,
             "country_id":85632231,
-            "county_id":890475779,
+            "county_id":890474617,
+            "locality_id":102026353,
             "neighbourhood_id":890476045,
             "region_id":85673227
         }
@@ -131,7 +129,7 @@
     "wof:id":890476045,
     "wof:lastmodified":1796066469,
     "wof:name":"\ubc94\ucc9c\ub3d9",
-    "wof:parent_id":890475779,
+    "wof:parent_id":102026353,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-kr",
     "wof:superseded_by":[],

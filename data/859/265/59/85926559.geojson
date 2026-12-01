@@ -14,12 +14,6 @@
     "lbl:latitude":35.223088,
     "lbl:longitude":129.148112,
     "lbl:max_zoom":18.0,
-    "mailwoman:sources":[
-        {
-            "citation":"Mailwoman gazetteer row spr id=890472091 name=Haeundae: \"Bansong-dong at 35.2231, 129.1481 is in Haeundae-gu in north-east Busan; Saha-gu is in the south-west.\"",
-            "property":"wof:parent_id"
-        }
-    ],
     "mps:latitude":35.228136,
     "mps:longitude":129.149272,
     "mz:hierarchy_label":0,
@@ -65,10 +59,11 @@
     ],
     "src:lbl_centroid":"yerbashapes",
     "wof:belongsto":[
-        85632231,
-        85673227,
         102191569,
-        890472091
+        85632231,
+        890474617,
+        102026353,
+        85673227
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -83,7 +78,8 @@
         {
             "continent_id":102191569,
             "country_id":85632231,
-            "county_id":890472091,
+            "county_id":890474617,
+            "locality_id":102026353,
             "neighbourhood_id":85926559,
             "region_id":85673227
         }
@@ -94,7 +90,7 @@
     ],
     "wof:lastmodified":1796066469,
     "wof:name":"Bansong-dong",
-    "wof:parent_id":890472091,
+    "wof:parent_id":102026353,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-kr",
     "wof:superseded_by":[],
